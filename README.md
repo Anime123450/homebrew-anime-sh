@@ -3,10 +3,14 @@
 Homebrew tap for **[anime-sh](https://github.com/Anime123450/anime-sh)** — watch anime from your terminal.
 
 ```bash
-brew tap Anime123450/anime-sh
-brew install anime-sh
+brew install anime123450/anime-sh/anime-sh
 anime
 ```
+
+Use the full name. Homebrew no longer loads formulae from a third-party tap
+until they are trusted, so `brew tap` followed by a bare `brew install anime-sh`
+is refused. Installing by the full name taps the repository and trusts this one
+formula. Upgrades after that work with the short name.
 
 > **This takes a while: about 30 minutes on macOS, an hour on Linux.** Measured
 > in CI, not guessed. A tap has no prebuilt bottles, so Homebrew compiles every
