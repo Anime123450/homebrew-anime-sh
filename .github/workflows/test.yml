@@ -57,6 +57,13 @@ jobs:
           mkdir -p "$taps"
           cp -R checkout "$taps/homebrew-anime-sh"
 
+      # Homebrew now refuses to load formulae from a non-official tap until it
+      # is trusted, and `brew audit` runs before anything that would trust it
+      # implicitly. Trust this one formula, not the whole tap — the same thing a
+      # user's `brew install anime123450/anime-sh/anime-sh` does.
+      - name: Trust the formula
+        run: brew trust --formula anime123450/anime-sh/anime-sh
+
       - name: Lint the formula
         run: brew audit --formula anime123450/anime-sh/anime-sh
 
