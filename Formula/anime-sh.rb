@@ -4,8 +4,8 @@ class AnimeSh < Formula
 
   desc "Watch anime from your terminal"
   homepage "https://github.com/Anime123450/anime-sh"
-  url "https://files.pythonhosted.org/packages/37/bc/06a37d40d8b2e444eb9d5f1cdfa06b5f3cfa4a709d6df5f0905b85e0ba37/anime_sh-0.2.94.tar.gz"
-  sha256 "dac66a4131e0d93e998e3c0b6d5c46355f97e44fc01695695de99436a72af8cd"
+  url "https://files.pythonhosted.org/packages/a0/da/fee490ede3d65d7613c31beead3a0b66045efbbbe2c6d8257bb14203f8f7/anime_sh-0.2.95.tar.gz"
+  sha256 "b42970c9f1012fdd59073b56c4519533aee4d7d3cce74d190c581631a53445dd"
   license "MIT"
 
   depends_on "rust" => :build
@@ -125,6 +125,11 @@ class AnimeSh < Formula
   resource "shellingham" do
     url "https://files.pythonhosted.org/packages/58/15/8b3609fd3830ef7b27b655beb4b4e9c62313a4e8da8c676e142cc210d58e/shellingham-1.5.4.tar.gz"
     sha256 "8dbca0739d487e5bd35ab3ca4b36e11c4078f3a234bfce294b0a0291363404de"
+  end
+
+  resource "sniffio" do
+    url "https://files.pythonhosted.org/packages/a2/87/a6771e1546d97e7e041b6ae58d80074f81b7d5121207425c964ddf5cfdbd/sniffio-1.3.1.tar.gz"
+    sha256 "f4324edc670a0f49750a81b895f35c3adb843cca46f0530f79fc1babb23789dc"
   end
 
   resource "textual" do
